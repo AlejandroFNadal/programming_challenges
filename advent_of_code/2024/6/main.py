@@ -23,24 +23,21 @@ def start_finder(ii, j, mlab):
 # i, j = start_finder(0, 0, lab)
 
 
-def loop_finder(a,b,mat, cdir):
+def loop_finder(a, b, mat, cdir):
     if cdir == 'up':
-        #if a >= 1 and b < len(mat[0]) - 2 and mat[a][b + 1] in ['r', '+'] and mat[a][b + 2] in ['r', '+']:
         if a >= 1 and b < len(mat[0]) - 1 and mat[a][b + 1] in ['r', '+']:
             return True
     if cdir == 'down':
-        #if a < len(mat[0]) -1 and b < len(mat[0]) - 2 and mat[a][b - 1] in ['l', '+'] and mat[a][b - 2]  in ['l', '+']:
         if a < len(mat[0]) -1 and b < len(mat[0]) - 1 and mat[a][b - 1] in ['l', '+']:
             return True
     if cdir == 'left':
-        #if b >= 1 and a >=2 and mat[a - 1][b] in ['t', '+'] and mat[a -2][b] in ['t', '+']:
         if b >= 1 and a >=1 and mat[a - 1][b] in ['t', '+']:
             return True
     if cdir == 'right':
-        #if b < len(mat[0]) -1 and a < len(mat) - 1 and mat[a +1][b] in ['b', '+'] and mat[a + 2][b] in ['b', '+']:
         if b < len(mat[0]) -1 and a < len(mat) - 1 and mat[a +1][b] in ['b', '+']:
             return True
     return False
+
 
 def path_finder():
     i = 70

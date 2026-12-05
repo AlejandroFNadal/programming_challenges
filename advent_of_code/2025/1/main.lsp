@@ -1,4 +1,9 @@
 (defvar *sum* 0)
+(defun wrapping_add (op val)
+    (if (char= op #\+)
+      )
+    (let ((testval )))
+  )
 (with-open-file (in "input.txt")
   (loop for line = (read-line in nil nil)
         while line
